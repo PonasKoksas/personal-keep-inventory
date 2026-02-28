@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "personalkeepinv",
+  "version": "${version}",
+  "name": "Personal Keep Inventory",
+  "description": "Lets each player individually toggle keep inventory for themselves.",
+  "authors": ["Server Admin"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.personalkeepinv.PersonalKeepInv"]
+  },
+  "mixins": ["personalkeepinv.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1"
+  }
+}
